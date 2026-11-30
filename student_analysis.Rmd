@@ -1,18 +1,16 @@
 # Purpose
+This script analyzes student performance data and produces summary statistics and visualizations.
 
 ## Inputs
+- student_data.csv
 
 ## Outputs
+- Summary statistics
+- Histogram of grades
 
 ## Required Packages
-
-## Load Data
-
-## Summary Statistics
-
-## Visualization Example
-
-## Conclusion
+```{r}
+library(tidyverse)
 
 AI Assistance Disclosure
 AI Tool Used: Microsoft Copilot AI Assistance Declaration
