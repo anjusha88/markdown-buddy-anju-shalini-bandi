@@ -1,1 +1,15 @@
+# Purpose
 
+## Inputs
+
+## Outputs
+
+## Required Packages
+
+## Load Data
+
+## Summary Statistics
+
+## Visualization Example
+
+## Conclusion
