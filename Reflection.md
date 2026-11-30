@@ -19,3 +19,14 @@ All final calculations are done by myself. I am responsible for the accuracy and
 2. What strengths and weaknesses did you notice?
 
 3. How did you verify the AI-generated output?
+
+# Reflection
+
+## Prompt Wording Impact
+Using specific prompts helped generate more accurate Markdown formatting and documentation structure. Clear instructions resulted in better quality outputs and reduced editing time.
+
+## Debugging Insight
+The most useful debugging step was checking Markdown heading levels and code block formatting. This helped identify formatting issues quickly.
+
+## Verifying AI-Generated Content
+AI-generated content should be verified by reviewing the Markdown syntax, testing code examples, and comparing outputs with assignment requirements.
